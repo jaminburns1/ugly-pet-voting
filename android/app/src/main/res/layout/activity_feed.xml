@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:fitsSystemWindows="true" android:padding="24dp" >
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Pet Feed" android:textSize="30sp" android:textStyle="bold" android:gravity="center" android:layout_marginBottom="16dp" />
+<Button android:id="@+id/addPetButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Add Pet" />
+<Button android:id="@+id/leaderboardButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Leaderboard" />
+<Button android:id="@+id/signOutButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sign Out" />
+<ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"><LinearLayout android:id="@+id/petList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" /></ScrollView>
+</LinearLayout>
